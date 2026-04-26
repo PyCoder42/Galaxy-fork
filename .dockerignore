@@ -1,0 +1,11 @@
+node_modules
+build
+.git
+.github
+.gitignore
+.eslintignore
+.prettierignore
+.prettierrc
+README.md
+LICENSE
+fly.toml
