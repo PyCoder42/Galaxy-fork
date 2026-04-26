@@ -1,6 +1,5 @@
 {
   "compilerOptions": {
-    "strict": true,
     "target": "ESNext",
     "module": "ESNext",
     "moduleResolution": "node",
@@ -9,7 +8,8 @@
     "jsx": "preserve",
     "jsxImportSource": "solid-js",
     "types": ["vite/client"],
-    "noEmit": true,
-    "isolatedModules": true
-  }
+    "noEmit": true
+  },
+  "include": ["src/**/*", "vite.config.js", "build.js", "index.js"],
+  "exclude": ["node_modules", "build"]
 }
